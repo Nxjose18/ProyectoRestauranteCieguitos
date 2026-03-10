@@ -1,0 +1,14 @@
+.boton_reserva_carta{
+width: fit-content;
+  height: auto;
+  padding: 10px;
+  text-decoration: none;
+  border-radius: 6px;
+  border: none;
+  box-shadow: 2px 4px 8px #8b590377;
+  background-color: #EBAD3D;
+  color: #8B5A03;
+  font-size: 20px;
+  border-bottom-left-radius: 15px;
+  border-bottom-right-radius: 15px;
+}

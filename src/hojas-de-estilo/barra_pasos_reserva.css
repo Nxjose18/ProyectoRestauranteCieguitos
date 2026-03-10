@@ -1,0 +1,34 @@
+.contenedor-pasos{
+    width: 100%;
+    height: 10%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  background:#e6d6bd;
+  padding:20px;
+}
+
+.paso{
+  display:flex;
+  align-items:center;
+  gap:6px;
+  color:#7a756b;
+  font-size:16px;
+}
+
+.paso svg{
+  font-size:18px;
+}
+
+.linea{
+  flex:1;
+  height:2px;
+  background:#b9b1a3;
+  margin:0 10px;
+}
+
+.paso.activo{
+  color:red;
+  border-bottom:2px solid red;
+  padding-bottom:4px;
+}

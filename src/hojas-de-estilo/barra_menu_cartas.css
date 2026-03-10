@@ -1,0 +1,16 @@
+.contenedor_Menu{
+    width: 50%;
+    height: 100%;
+    background-color: #EBAD3D;
+    align-items: center;
+    display: flex;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+.btn{
+    width: 25%;
+    text-decoration: none;
+    border: none;
+    color: #8B5A03;
+    background-color: #EBAD3D;
+}

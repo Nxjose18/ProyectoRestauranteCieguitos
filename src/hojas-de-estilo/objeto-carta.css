@@ -1,0 +1,87 @@
+.objeto-1{
+    height: 150px;
+    width: 100%;
+    background-image: url(../imagenes/forma-1-carta.svg);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: absolute;
+    z-index: 1;
+    align-content: center;
+    text-align: right;
+    display: flex;
+}
+.objeto-1 img{
+    height: 90%;
+    width: auto;
+}
+
+.objeto-2{
+    height: 150px;
+    width: 100%;
+    background-image: url(../imagenes/forma-2-carta.svg);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: absolute;
+    align-content: center;
+    align-items: center;
+    z-index: 2;
+    margin-top: 117px;
+    display: flex;
+}
+.objeto-2 img{
+    height: 90%;
+    width: auto;
+}
+
+.contenedor_complemento{
+    width: 400px;
+    min-width: 50px;
+    height: 250px;
+    display: block;
+    position: relative;
+    margin-top: 25px;
+}
+.titulo_plato{
+    color: #8E6825;
+
+
+}
+.subtitulo_plato{
+    color: #DD8D00;
+}
+.contenedor_texto{
+    width: 100%;
+    max-width: 400px;
+    height: 85%;
+    align-content: center;
+    justify-items: center;
+}
+
+@media screen and (max-width: 1800px){
+
+    .contenedor_complemento{
+        max-width: 500px;
+        height: 260px;
+    }
+
+    .objeto-1,
+    .objeto-2{
+        height: 130px;
+    }
+    .objeto-2 img{
+        margin-right: 25px ;
+        margin-top: 12px;
+        margin-bottom: 12px;
+        height: 80%;
+
+    }
+    .objeto-1 img{
+        margin-left: 25px ;
+        margin-top: 12px;
+        margin-bottom: 12px;
+        height: 80%;
+
+    }
+}

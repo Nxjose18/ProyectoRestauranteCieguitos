@@ -17,157 +17,97 @@ html, body{
   text-align: center;
 }
 
-h1 {
-  font-size: 2.5rem;
-  font-weight: 700;
-  text-align: center;
-  margin: 40px 0;
 
-}
 
-.nav-bar{
-    width: 100%;
-    height: 8%;
+
+.cuerpo2{
     display: flex;
-    align-items: center;
-    justify-content: space-between;
-    position: fixed;
-    padding-right: 10px;
-    padding-left: 10px;
-    top: 0;
-    background-color: #F2E1C4;
-    border-bottom: rgba(0, 0, 0, 0.199) 1px solid;
-}
-.barra-menu-logo{
-  height: 100%;
-  width: auto;
-}
-.barra-menu-logo img{
-  height: 60px;
-  margin: 5px;
-  float: left;
-}
-.nav-menu-opciones{
-  height: 100%;
-  width: 60%;
-  align-content: center;
-  justify-items: center;
-}
-
-.nav-menu-opciones ul {
-    list-style: none;
-    display: flex;
-    gap: 25px;
-    margin: 0;
-    padding: 0;
-    float: right;
-}
-
-.nav-menu-opciones ul li a {
-    text-decoration: none;
-    color: #8B5A03;
-    font-size: 16px;
-    transition: 0.3s;
-    padding: 5px;
-}
-
-.btn-login{
-  width: 75px;
-  text-decoration: none;
-  border-radius: 6px;
-  border: none;
-  box-shadow: 2px 4px 8px #8b59037a;
-  color: #BE8116;
-  background-color: #FFE4B4;
-}
-
-.btn-registro{
-  width: 75px;
-  text-decoration: none;
-  border-radius: 6px;
-  border: none;
-  box-shadow: 2px 4px 8px #8b590377;
-  color: #E59F23;
-   background-color: #FFE4B4;
-}
-
-/* seccion principal */
-.cuerpo{
-  display: flex;
   flex-direction: column;
   align-items: center;
   min-height: 92vh;
-  margin-top: 8vh;
   width: 100%;
+    margin-top: 3%;
 }
-.seccion-principal{
+/*seccion carta*/
+.Seccion-carta{
   width: 100%;
   height: 100%;
-  justify-items: center;
-  display: flexbox;
-}
-.conenedor-principal{
-  width: 100%;
-  height: 80%;
   display: flex;
+  flex-wrap: wrap;
 }
-.texto-principal{
+.contenerdor_btn_reserva{
+  width: 100%;
+  height: 10%;
+}
+.contenedor_Hamburguesa_tipo1{
   width: 50%;
-  height: 100%;
-  align-content: center;
+  height: 83%;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  text-align: center;
 }
-.texto-principal p{
-  color: #8E6825;
-  font-size: 2rem;
-}
-.texto-principal img{
-  height: 50%;
-}
-.imagen-principal{
+.contenedor_Hamburguesa_tipo2{
   width: 50%;
-  height: 100%;
-  align-content: center;
+  height: 83%;
+    padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  text-align: center;
+}
+.contenedor_opciones_carta{
+  width: 100%;
+  height: 8%;
+  display: flex;
   justify-content: center;
+  align-items: flex-end;
+
 }
-.imagen-principal img{
-  height: 70%;
+.fila-v-1, .fila-v-2{
+  width: 50%;
+  height: 85%;
+  justify-items: center;
+}
+/*seccion reserva*/
+.cuerpo3{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 3%;
+  min-height: 100vh;
+  width: 100%;
+}
+.seccion_reserva{
+    width: 100%;
+  height: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  background: url(./imagenes/fondo-reserva.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.contenedor_reserva{
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.461);
 }
 
-.btn-r, .btn-c{
-  width: 90px;
-  height: 25px;
-  margin: 20px;
-  text-decoration: none;
-  border-radius: 6px;
-  border: none;
-  box-shadow: 2px 4px 8px #8b590377;
-  color: #8E6825;
-  background-color: #FFE4B4;
+/* */
+.siep{
+    color: rgb(197, 197, 197);
+    display: flex;
+    justify-content: center;
 }
-.opciones-carta{
-  height: 20%;
-  width: 80%;
-  display: flex;
-  border-top-left-radius: 15px;
-  border-top-right-radius: 15px;
-  background-color: #FFD286;
-}
-.opciones-carta-texto{
-  width: 50%;
-  align-content: center;
-  text-align: left;
-  color: #8E6825;
-  font-weight: 700;
-  margin-left: 8px;
-}
-.titulo-opcion{
-  font-size: 2rem;
-  margin: 8px;
-}
-.opciones-carta-btn{
-  width: 50%;
-  align-content: center;
-  align-items: center;
-  justify-content: center;
-  display: flex;
+
+
+
+.pro {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap : 15px;
+    width: 100%;
+
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }

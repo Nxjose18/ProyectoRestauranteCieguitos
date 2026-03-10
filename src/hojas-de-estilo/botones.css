@@ -1,0 +1,10 @@
+.botones{
+  width: 90px;
+  height: 25px;
+  text-decoration: none;
+  border-radius: 6px;
+  border: none;
+  box-shadow: 2px 4px 8px #8b590377;
+  color: #8E6825;
+  background-color: #FFE4B4;
+}
